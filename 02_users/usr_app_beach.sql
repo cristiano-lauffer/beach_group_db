@@ -1,2 +1,3 @@
 -- drop user usr_app_beach;
-CREATE USER usr_app_beach IDENTIFIED BY '';
+-- A senha precisa ser a mesma da ConnectionString em beach_group_api/BeachGroupAPI/appsettings.json
+CREATE USER usr_app_beach IDENTIFIED BY '123456';
